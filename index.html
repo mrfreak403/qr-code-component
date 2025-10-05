@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- import tailwindcss via CDN  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- link boxicons library  -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- import google font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- extend tailwindcss fonts -->
+    <style type="text/tailwindcss">
+      @theme {
+        --font-outfit: "Outfit", sans-serif;
+      }
+    </style>
+    <title>QR Code Component</title>
+  </head>
+  <body
+    class="bg-blue-100 flex items-center justify-center min-h-screen font-outfit p-2"
+  >
+    <div
+      id="qr-code-card"
+      class="bg-white p-4 rounded-xl shadow-xl text-center p-6"
+    >
+      <div class="bg-blue-600 flex items-center justify-center py-6 rounded-xl">
+        <img
+          src="./pics/qr.png"
+          alt="qr-code"
+          class="sm:w-60 sm:h-60 lg:w-70 lg:h-70 w-50 h-50 filter invert"
+        />
+      </div>
+      <h1 class="font-bold text-2xl text-slate-900 max-w-[16em] my-3">
+        Improve your front-end skills by building projects
+      </h1>
+      <p class="max-w-[25em] text-slate-500">
+        Scan the QR code to visit Frontend Mentor and take your coding skills to
+        the next level
+      </p>
+    </div>
+  </body>
+</html>
